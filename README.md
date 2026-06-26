@@ -172,21 +172,11 @@
 
 ---
 
-## ⚡ Fun Facts
-
-- 🧠 I think in **LangGraph state machines** before I think in English
-- 🎙️ Built a voice agent that switches between English, Hinglish & Gujlish in real-time
-- 📈 I track Indian equity markets (Power, Pharma, Metals) with the same rigor I debug AI pipelines
-- 🔁 My debugging cycle: `prompt → test → hallucinate → fix → repeat`
-- 🇮🇳 Based in Surat — building AI from Gujarat to the world
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arjunnavadiya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arjun-navadiya-6ba048303/)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arjunnavadiya8@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arjunnavadiya8)
 
@@ -195,9 +185,5 @@
 ---
 
 <div align="center">
-
-*"The best AI systems are built at the intersection of great engineering and clear thinking about what humans actually need."*
-
-**⭐ If you find my work interesting, consider starring a repo — it fuels the next build!**
 
 </div>
