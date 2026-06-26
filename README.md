@@ -83,13 +83,13 @@
 </p>
 
 ### ☁️ DevOps & Tools
-<p>
+<!-- <p>
   <img src="https://skillicons.dev/icons?i=docker,git,github,aws,vscode&theme=dark" />
   &nbsp;
   <img src="https://img.shields.io/badge/BullMQ-FF0000?style=for-the-badge&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Deepgram-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Sarvam%20AI-FF6B6B?style=for-the-badge" />
-</p>
+</p> -->
 
 ---
 
