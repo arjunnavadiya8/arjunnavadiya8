@@ -18,10 +18,7 @@
 
 ## 🧠 About Me
 
-🎓 MCA Graduate from Uka Tarsadiya University (2024–2026)
-
-💼 AI Engineer at Vyapar TaxOne — building production AI systems
-
+🎓 MCA Graduate
 📍 Based in Surat, Gujarat, India
 
 🤖 I specialize in Generative AI, LLM Applications, RAG Systems & Agentic AI
@@ -95,7 +92,7 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<!-- <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=arjunnavadiya8&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=arjunnavadiya8&theme=tokyonight&hide_border=true" />
@@ -114,7 +111,7 @@
   <img src="https://github-profile-trophy.vercel.app/?username=arjunnavadiya8&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </div>
 
----
+--- -->
 
 ## 📈 Contribution Activity
 
