@@ -8,9 +8,9 @@
 <br/>
 
 <!-- PROFILE VIEWS + FOLLOWERS -->
-<img src="https://komarev.com/ghpvc/?username=arjunnavadiya8&label=Profile+Views&color=6E40C9&style=flat-square" alt="Profile Views" />
+<!-- <img src="https://komarev.com/ghpvc/?username=arjunnavadiya8&label=Profile+Views&color=6E40C9&style=flat-square" alt="Profile Views" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/arjunnavadiya8?label=Followers&style=flat-square&color=6E40C9" alt="GitHub Followers" />
+<img src="https://img.shields.io/github/followers/arjunnavadiya8?label=Followers&style=flat-square&color=6E40C9" alt="GitHub Followers" /> -->
 
 </div>
 
