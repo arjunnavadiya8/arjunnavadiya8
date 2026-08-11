@@ -1,97 +1,192 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6E40C9&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+LLM+%7C+Agentic+AI+%7C+RAG;LangChain+%C2%B7+LangGraph+%C2%B7+FastAPI+%C2%B7+Python;Building+AI+Systems+That+Solve+Real+Problems" alt="Typing SVG" />
+# Hi, I'm Arjun Navadiya 👋
 
-<br/><br/>
+### AI/ML Engineer · GenAI · RAG · Agentic AI · Voice AI
 
-<img src="https://komarev.com/ghpvc/?username=arjunnavadiya8&label=Profile+Views&color=6E40C9&style=flat-square" />
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/arjun-navadiya-6ba048303/">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-00A36C?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
+Building practical AI systems that turn messy data, documents, and conversations into useful products.
+
+<p>
+  <a href="https://www.linkedin.com/in/arjun-navadiya-6ba048303/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:arjunnavadiya8@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/arjunnavadiya8">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=arjunnavadiya8&label=Profile%20Views&color=6E40C9&style=flat-square" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## 🧠 About Me
 
-I'm an AI Engineer with a focus on building production-ready intelligent systems — from document understanding pipelines to real-time conversational agents.
+I'm an **AI/ML Engineer focused on Generative AI and intelligent automation**. I enjoy taking an AI idea from prototype to a working backend system, with particular interest in **RAG, LLM applications, document intelligence, and real-time voice AI**.
 
-I enjoy working at the intersection of language models and practical engineering: designing systems that are not just technically sound but genuinely useful. My work spans agentic workflows, retrieval-augmented generation, voice AI, and LLM-powered automation.
+Currently, I'm working as an **AIML Intern at Vyapar TaxOne**, where I work on AI-driven automation and data systems, including financial document processing, OCR pipelines, SQL/BigQuery analytics, and LLM-powered workflows.
 
-Currently completing my **MCA at Uka Tarsadia University** and working at **Vyapar TaxOne**, where I build AI-driven automation tools for financial document processing.
+I care about the engineering behind AI systems: reliable retrieval, structured outputs, validation, latency, observability, and APIs that can actually survive contact with users. Because apparently making a model answer a question is only the beginning.
 
-- 📍 Surat, Gujarat, India &nbsp;·&nbsp; Open to roles in Ahmedabad · Remote
-- 📬 arjunnavadiya8@gmail.com
+- 📍 Surat, Gujarat, India
+- 🎓 MCA · Uka Tarsadia University
+- 💼 AIML Intern · Vyapar TaxOne
+- 🎯 Interested in AI/ML, GenAI, RAG, and Agentic AI roles
+- 🧩 Currently building and learning around production-oriented AI systems
 
 ---
 
-## 🛠️ Tech Stack
+## ⚙️ What I Work With
 
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,bash&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-**AI & Machine Learning**
+### 🤖 Generative AI & LLMs
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
-
-**LLM & Agentic AI**
-
-<p>
+  <img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-1C3C3C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-FF6B6B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 
-**Backend & APIs**
+**RAG:** Query transformation · HyDE · RAG Fusion · BM25 · MMR · Re-ranking · Hybrid Retrieval · Vector Search
+
+### 🧠 Machine Learning & Data
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebSocket-000000?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-**Databases & Vector Stores**
+### 📄 Document AI & OCR
+
+**PDF extraction · OCR · Table detection · Document parsing · Structured output · Validation pipelines**
+
+Tools I've worked with include **PyMuPDF, pdfplumber, DocTR, YOLO, Chandra OCR, and LLM-based extraction**.
+
+### 🎙️ Voice AI
+
+**Speech-to-Text · Language Detection · Translation · RAG · LLM · Text-to-Speech · WebSockets · Streaming · Interrupt Handling**
+
+Experience with **Deepgram, Sarvam AI, LiveKit, FAISS, FastAPI**, and multilingual voice workflows for English, Hindi, and Gujarati.
+
+### 🛠️ Backend & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6900?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,vscode,mongodb,redis&theme=dark" />
   <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-</p>
-
-**DevOps & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6900?style=for-the-badge" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 🚀 Featured Projects
+
+### 🎙️ [Support Voice Agent](https://github.com/arjunnavadiya8/Support-voice-agent)
+
+Real-time multilingual customer-support voice agent built around a streaming voice pipeline.
+
+**Pipeline:** `Voice → STT → Language Detection → Translation → RAG → LLM → TTS → Voice`
+
+**Highlights:**
+- Real-time WebSocket-based interaction
+- English, Hindi, and Gujarati support
+- FAISS-powered knowledge-base retrieval
+- Streaming response and audio generation
+- Interrupt handling for natural conversations
+- Sentence-level TTS prefetching for lower perceived latency
+
+**Stack:** `Python · FastAPI · Deepgram · LiveKit · FAISS · RAG · LLM · Sarvam`
+
+---
+
+### 📄 [Financial PDF Extraction](https://github.com/arjunnavadiya8/financial-pdf-extraction)
+
+AI-assisted bank statement extraction pipeline designed to convert inconsistent financial PDFs into validated structured transaction data.
+
+**Highlights:**
+- Bank and format identification
+- PDF extraction with rule-based parsing and LLM fallback
+- Dynamic extraction-script generation for new layouts
+- Schema and balance-continuity validation
+- Self-healing extraction workflow
+- JSON/CSV normalization across multiple bank formats
+
+**Stack:** `Python · pdfplumber · Regex · Pandas · LLM · FastAPI`
+
+---
+
+### 🔎 [Context Filtering & Re-ranking](https://github.com/arjunnavadiya8/Context-Filtering-Re-ranking)
+
+Retrieval pipeline focused on improving RAG context quality through filtering and semantic re-ranking before generation.
+
+**Stack:** `Python · LangChain · Hugging Face · FAISS · RAG`
+
+---
+
+### 📰 [Wikipedia AI News Generator](https://github.com/arjunnavadiya8/wikipedia-news)
+
+Automated news-content pipeline that collects current events, generates summaries, and publishes them through a Streamlit application.
+
+**Stack:** `Python · Wikipedia API · Gemini · Streamlit · FastAPI · Image Generation`
+
+---
+
+### 📊 [Employee Attrition Analysis](https://github.com/arjunnavadiya8/employee-attrition-analysis)
+
+Machine-learning project for employee attrition prediction with model evaluation and explainability.
+
+**Stack:** `Python · Scikit-learn · XGBoost · SHAP`
+
+---
+
+## 💼 What I Build
+
+```text
+Data / Documents
+      ↓
+  Extraction
+      ↓
+  Validation
+      ↓
+ Retrieval / RAG
+      ↓
+    LLM / AI
+      ↓
+ API / Workflow
+      ↓
+  Real Product
+```
+
+My strongest interest is at the intersection of **AI research concepts and practical software engineering**: building systems where retrieval, models, APIs, data pipelines, and evaluation work together rather than existing as five disconnected GitHub folders named `final_final_v2`.
+
+---
+
+## 📚 Currently Learning
+
+- 🕸️ **Advanced LangGraph** for stateful AI workflows
+- 🎛️ **LoRA / QLoRA** for efficient LLM fine-tuning
+- 🎙️ **Real-time Voice AI** and low-latency streaming architectures
+- ☁️ **MLOps / LLMOps** for deploying and monitoring AI systems
+- 🧪 **Evaluation** for RAG and LLM applications
+- 🧠 **Agentic RAG** and reliable tool-using AI systems
+
+---
+
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arjunnavadiya8&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arjunnavadiya8&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=arjunnavadiya8&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
@@ -102,41 +197,24 @@ Currently completing my **MCA at Uka Tarsadia University** and working at **Vyap
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 🎙️ [**Support Voice Agent**](https://github.com/arjunnavadiya8/Support-voice-agent) | Real-time multilingual voice agent with STT → LLM → TTS pipeline, interrupt handling & RAG knowledge base | FastAPI · Deepgram · Sarvam · FAISS · GPT-4o |
-| 📄 [**Bank Statement Extraction**](https://github.com/arjunnavadiya8/financial-pdf-extraction) | Intelligent financial document parser using OCR + LLM with structured output and validation | Python · OCR · LangChain · FastAPI |
-| 🔍 [**RAG Re-ranking Pipeline**](https://github.com/arjunnavadiya8/Context-Filtering-Re-ranking) | Advanced retrieval pipeline with semantic re-ranking for improved answer precision | LangChain · HuggingFace · FAISS |
-| 📰 [**AI News Generator**](https://github.com/arjunnavadiya8/wikipedia-news) | Automated daily news platform with AI-powered summarization and content delivery | Gemini · Wikipedia API · Streamlit |
-| 🧬 [**Employee Attrition Prediction**](https://github.com/arjunnavadiya8/employee-attrition-analysis) | End-to-end ML pipeline with XGBoost, SHAP explainability and business insights dashboard | Scikit-learn · XGBoost · SHAP |
-
----
-
-## 📚 Currently Exploring
-
-- 🕸️ **LangGraph Multi-Agent Workflows** — stateful orchestration with complex agent graphs
-- 🎛️ **LoRA / QLoRA Fine-Tuning** — efficient fine-tuning of open-source LLMs
-- 🎙️ **LiveKit RTC** — low-latency real-time voice AI infrastructure
-- ☁️ **AWS Bedrock** — managed LLM deployment at scale
-
----
-
-## 🤝 Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arjun-navadiya-6ba048303/)
+<a href="https://www.linkedin.com/in/arjun-navadiya-6ba048303/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 &nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arjunnavadiya8@gmail.com)
+<a href="mailto:arjunnavadiya8@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 &nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arjunnavadiya8)
+<a href="https://github.com/arjunnavadiya8">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-</div>
+<br/><br/>
 
-<br/>
+**Open to AI/ML · GenAI · RAG · AI Engineering opportunities**
 
-<div align="center">
-  <sub>Always open to interesting problems, collaborations, and the right opportunity.</sub>
 </div>
